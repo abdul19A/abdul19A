@@ -7,8 +7,16 @@ I started out by making small games and now I'm working on bigger ones!
 
 - I'm Currently Working on [Chess](https://github.com/abdul19A/Chess)! ♖♘
 
-###Contact Me!
-  - On my [LinkedIn](https://www.linkedin.com/in/abdul-abusharbain/) OR [email me](mailto:abdul.abusharbain@gmail.com)!
+
+### My Specialization!
+  - I mainly use and best at C++ for most of my projects.
+  - I am very familiar with C, python and Java!
+  - My knowledge is deepest in Game Development
+  - Have strong knowledge and some experience in Graphics and Embedded Programming. 
+
+### Questions?
+  - Contact me on [LinkedIn](https://www.linkedin.com/in/abdul-abusharbain/) OR [Email me](mailto:abdul.abusharbain@gmail.com)!
+  - I am currently open for work!
 
 <!--
 **abdul19A/abdul19A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

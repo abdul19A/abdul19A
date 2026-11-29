@@ -7,6 +7,8 @@ I started out by making small games and now I'm working on bigger ones!
 
 - I'm Currently Working on [Chess](https://github.com/abdul19A/Chess)! ♖♘
 
+###Contact Me!
+  - On my [LinkedIn](https://www.linkedin.com/in/abdul-abusharbain/) OR [email me](mailto:abdul.abusharbain@gmail.com)!
 
 <!--
 **abdul19A/abdul19A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

@@ -10,12 +10,12 @@ I started out by making small games and now I'm working on bigger ones!
 
 ### My Specialization!
   - I mainly use and best at __C++__ for most of my projects.
-  - I am very familiar with __C__, __python__ and __Java__!
+  - I am very familiar with __C__, __Python__ and __Java__!
   - My knowledge is deepest in __Game Development__.
   - Have strong knowledge and some experience in __Graphics__ and __Embedded Programming__. 
 
 ### Questions?
-  - Contact me on [LinkedIn](https://www.linkedin.com/in/abdul-abusharbain/) OR [Email me](mailto:abdul.abusharbain@gmail.com)!
+  - Contact me on [Linkedin](https://www.linkedin.com/in/abdul-abusharbain/) OR [Email me](mailto:abdul.abusharbain@gmail.com)!
   - I am currently open for work!
 
 ### My Projects (Click to View Repo)

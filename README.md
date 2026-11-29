@@ -19,7 +19,7 @@ I started out by making small games and now I'm working on bigger ones!
   - I am currently open for work!
 
 ### Click on My Projects!!
-[<img width="285" height="230" alt="image" src="https://github.com/user-attachments/assets/3617883d-7e81-4742-9a17-d086d487d794" />](JuliaSetsSFML)
+[<img width="285" height="230" alt="image" src="https://github.com/user-attachments/assets/3617883d-7e81-4742-9a17-d086d487d794" />](https://github.com/abdul19A/JuliaSetsSFML)
 <!--
 **abdul19A/abdul19A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

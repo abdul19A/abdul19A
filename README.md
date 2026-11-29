@@ -18,6 +18,8 @@ I started out by making small games and now I'm working on bigger ones!
   - Contact me on [LinkedIn](https://www.linkedin.com/in/abdul-abusharbain/) OR [Email me](mailto:abdul.abusharbain@gmail.com)!
   - I am currently open for work!
 
+### Click on My Projects!!
+[<img width="285" height="230" alt="image" src="https://github.com/user-attachments/assets/3617883d-7e81-4742-9a17-d086d487d794" />](JuliaSetsSFML)
 <!--
 **abdul19A/abdul19A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
